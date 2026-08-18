@@ -1,0 +1,7 @@
+{"skill":"four-layer-vlog","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我每天就是上班吃饭，Vlog剪出来全是流水账，怎么设计？","expected_behavior":"激活本Skill，选择用户回报、主线、反差交互和IP锚点。","notes":"软素材"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我想做30天零基础学冲浪的挑战Vlog，帮我搭结构。","expected_behavior":"激活本Skill，用硬素材目标、规则、障碍与延续设计。","notes":"挑战Vlog"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Design a daily vlog that feels real but still has a narrative.","expected_behavior":"激活本Skill并输出四层方案。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我想给所有视频设计一个长期不造假的人设。","expected_behavior":"不激活本Skill，应激活authentic-ip-design。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我把这段专家口播改得更易懂。","expected_behavior":"不激活本Skill，应激活low-cost-multimodal-script。","notes":"非Vlog"},
+{"id":"edge-01","type":"edge_case","prompt":"我今天真的什么都没发生，还能拍吗？","expected_behavior":"可激活；若无法建立用户回报和主线，应建议不拍或积累素材，而非强行制造事件。","notes":"无事件边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

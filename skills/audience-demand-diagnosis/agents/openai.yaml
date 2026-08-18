@@ -1,0 +1,4 @@
+interface:
+  display_name: "Audience Demand Diagnosis"
+  short_description: "诊断受众真实需求、心理回报与内容进入情境，并形成清晰内容承诺"
+  default_prompt: "Use $audience-demand-diagnosis to identify the audience need and content promise for this idea."

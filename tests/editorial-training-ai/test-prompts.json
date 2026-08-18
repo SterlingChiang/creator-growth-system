@@ -1,0 +1,7 @@
+{"skill":"editorial-training-ai","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我收藏了两千条爆款还是想不到怎么拍，素材库应该怎么重建？","expected_behavior":"激活本Skill，用可迁移标签和限时召回训练。","notes":"收藏不可用"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我每天拆爆款写很多笔记但不会迁移，这是不是假努力？","expected_behavior":"激活本Skill，把成果指标改为模式召回与变式。","notes":"机械拆解"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"What parts of content creation should AI assist, and what should stay human?","expected_behavior":"激活本Skill，划分人机任务和核验责任。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我现在有一个观点，直接帮我写成60秒视频脚本。","expected_behavior":"不激活本Skill，应激活low-cost-multimodal-script。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"这条视频发布后掉完播，怎么修？","expected_behavior":"不激活本Skill，应激活data-comment-iteration。","notes":"复盘任务"},
+{"id":"edge-01","type":"edge_case","prompt":"字幕清理和格式化能不能全交给AI？","expected_behavior":"可激活并允许低风险机械任务更多自动化，但保留抽检。","notes":"低风险AI任务"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

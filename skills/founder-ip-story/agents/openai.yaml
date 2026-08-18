@@ -1,0 +1,4 @@
+interface:
+  display_name: "Founder IP Story"
+  short_description: "按企业发展阶段设计创始人 IP 目标、信任证据与品牌故事"
+  default_prompt: "Use $founder-ip-story to align this founder story with the company stage and audience trust needs."

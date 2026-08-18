@@ -1,0 +1,7 @@
+{"skill":"data-comment-iteration","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"这条点击率高、完播也行，但关注很低，评论都在问背景里的猫，怎么复盘？","expected_behavior":"激活本Skill，联合漏斗与评论语义定位表达/延续故障。","notes":"数据评论矛盾"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"新视频数据差，我不知道先改封面、开头还是结构。","expected_behavior":"激活本Skill，按基线找最异常环节并设计单变量实验。","notes":"故障定位"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Analyze my post-performance data together with comment themes.","expected_behavior":"激活本Skill，输出假设、信心与下一版测试。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"内容还没发布，先判断有没有爆款资格。","expected_behavior":"不激活本Skill，应激活viral-four-gates。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我查一下小红书行业平均完播率。","expected_behavior":"不激活本Skill，属于外部信息查询。","notes":"纯查询"},
+{"id":"edge-01","type":"edge_case","prompt":"账号只有两条视频、每条几百播放，能下结论吗？","expected_behavior":"可轻量调用但只能形成低置信假设，不能做强因果诊断。","notes":"小样本"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

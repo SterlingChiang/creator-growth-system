@@ -1,0 +1,7 @@
+{"skill":"low-cost-multimodal-script","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"这段产品演示口播一直在说画面已经看到的动作，帮我重做声画分工。","expected_behavior":"激活本Skill，先画面轴后声音轴并删除重复。","notes":"声画重复"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我有观点和素材，想写成能听懂、信息密度高的60秒视频。","expected_behavior":"激活本Skill，确定核心变化、形式和多模态脚本。","notes":"脚本任务"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Turn this outline into a visual-first short-video script.","expected_behavior":"激活本Skill，交付画面先行脚本。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我的日常Vlog没有主线，应该选陪伴还是造梦？","expected_behavior":"不激活本Skill，应激活four-layer-vlog。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"我还不知道做什么赛道，先帮我定位。","expected_behavior":"不激活本Skill，应激活content-positioning。","notes":"上游定位"},
+{"id":"edge-01","type":"edge_case","prompt":"我要做医疗科普，能不能不用逐字稿只写大纲？","expected_behavior":"应谨慎调用；高风险内容保留逐字审校，仍可优化声画互补。","notes":"高精度边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emotional Memory Topics"
+  short_description: "把私人经历连接到具体、可信且可表达的共同情感记忆母题"
+  default_prompt: "Use $emotional-memory-topic to turn this experience into a specific and credible shared-emotion topic."

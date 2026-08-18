@@ -1,0 +1,7 @@
+{"skill":"founder-ip-story","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"公司刚验证产品，老板要做IP，应该先追品牌声量还是销售转化？","expected_behavior":"激活本Skill，按业务阶段选择IP主任务。","notes":"企业阶段"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"创始人履历很多，但脚本像简历，怎么讲成建立信任的品牌故事？","expected_behavior":"激活本Skill，用用户要—创始人有搭故事证据链。","notes":"故事结构"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Build a founder story that supports the current business goal.","expected_behavior":"激活本Skill，结合任务与证据输出内容组合。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我是个人博主，只想设计一个真实、有记忆点的人设。","expected_behavior":"不激活本Skill，应激活authentic-ip-design。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"我们已有产品，不依赖创始人，内容该展示什么购买证据？","expected_behavior":"不激活本Skill，应激活product-content-fit。","notes":"无创始人产品内容"},
+{"id":"edge-01","type":"edge_case","prompt":"产品口碑很差，能不能先靠老板故事救品牌？","expected_behavior":"不应把IP当替代品；先处理产品和经营问题，仅可做真实修复沟通。","notes":"基本面边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

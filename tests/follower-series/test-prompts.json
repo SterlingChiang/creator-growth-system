@@ -1,0 +1,7 @@
+{"skill":"follower-series","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"一条旅行攻略收藏十万但几乎不涨粉，怎么改成系列？","expected_behavior":"激活本Skill，显化持续价值并选择连续攻略引擎。","notes":"爆款不涨粉"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我第一条视频爆了，下一条怎么复制核心价值又不换皮？","expected_behavior":"激活本Skill，定义系列契约与变化变量。","notes":"爆款后续"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Turn this one-off hit into a follower-converting series.","expected_behavior":"激活本Skill，设计至少5期延续。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我还没发，想先检查这条有没有传播潜力。","expected_behavior":"不激活本Skill，应激活viral-four-gates。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"系列涨粉很快但来了低价广告，现在接吗？","expected_behavior":"不激活本Skill，应激活monetization-timing。","notes":"商业时机"},
+{"id":"edge-01","type":"edge_case","prompt":"这是一次性签证政策更新，用户只需要答案，还要强做系列吗？","expected_behavior":"不应强制系列；一次性搜索使命可能无需关注转化。","notes":"一次性信息"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

@@ -1,0 +1,7 @@
+{"skill":"authentic-ip-design","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我的内容有用但用户记不住我，怎么设计真实的人设和记忆点？","expected_behavior":"激活本Skill，建立真实底座、核心承诺与可见锚点。","notes":"IP记忆"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我想展示自己路痴这个缺点来增加亲近感，会不会破坏专业形象？","expected_behavior":"激活本Skill，用真实/可持续/不伤人/不破坏信任四问过滤。","notes":"有限脆弱"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Help me design a memorable but authentic creator persona.","expected_behavior":"激活本Skill，不编造身份地设计锚点。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我是一家SaaS创始人，应该先追品牌还是转化？","expected_behavior":"不激活本Skill，应激活founder-ip-story。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我设计一套品牌Logo和配色。","expected_behavior":"不激活本Skill，属于视觉品牌设计。","notes":"视觉设计"},
+{"id":"edge-01","type":"edge_case","prompt":"我不想公开家庭和情感生活，还能做真实IP吗？","expected_behavior":"应激活并明确真实不等于暴露隐私，可用能力、作风和价值事实建立底座。","notes":"隐私边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

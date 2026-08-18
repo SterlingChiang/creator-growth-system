@@ -1,0 +1,4 @@
+interface:
+  display_name: "Editorial Training and AI"
+  short_description: "建立可检索创作素材库，并划分创作者与 AI 的合理任务边界"
+  default_prompt: "Use $editorial-training-ai to build a retrievable creative library and define the right role for AI."

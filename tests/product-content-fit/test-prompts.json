@@ -1,0 +1,7 @@
+{"skill":"product-content-fit","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我喜欢逛餐厅但不会做饭，怎样把这个消费型兴趣做成产品和内容？","expected_behavior":"激活本Skill，盘点兴趣资产、买家和购买证据。","notes":"兴趣产品化"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我卖咨询服务，内容应该拍第一视角、案例还是口播才能让人相信？","expected_behavior":"激活本Skill，从购买证据反推形式。","notes":"产品到内容"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Find a product opportunity around this trend and design proof-building content.","expected_behavior":"激活本Skill，输出需求、交付与最小验证。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我的爆款系列正在涨粉，收到广告现在接吗？","expected_behavior":"不激活本Skill，应激活monetization-timing。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"我有三个兴趣，不知道账号主赛道选哪个。","expected_behavior":"不激活本Skill，应激活content-positioning。","notes":"账号定位"},
+{"id":"edge-01","type":"edge_case","prompt":"我有很多点赞，但没人明确说愿意付费，能直接开发课程吗？","expected_behavior":"应激活并要求先做访谈、预售或咨询等最小支付验证。","notes":"流量非需求"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

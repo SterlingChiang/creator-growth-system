@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Positioning"
+  short_description: "用资源、用户、平台与商业目标的交集确定可验证账号定位"
+  default_prompt: "Use $content-positioning to develop a testable positioning for this creator account."

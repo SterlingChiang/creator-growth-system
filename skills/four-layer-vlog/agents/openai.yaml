@@ -1,0 +1,4 @@
+interface:
+  display_name: "Four-Layer Vlog"
+  short_description: "从用户回报、平台表达、素材策略与 IP 沉淀四层设计 Vlog"
+  default_prompt: "Use $four-layer-vlog to design this vlog across audience payoff, expression, material, and IP layers."

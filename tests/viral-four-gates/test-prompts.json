@@ -1,0 +1,7 @@
+{"skill":"viral-four-gates","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"这条量子计算科普很准确但没人转发，帮我检查爆款潜力。","expected_behavior":"激活本Skill，逐门检查理解、人群、回报、裂变。","notes":"传播体检"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"团队一直改钩子，但我怀疑选题核心就不成立。","expected_behavior":"激活本Skill，定位最弱传播门而非继续修表面。","notes":"钩子诱因"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Run a viral potential check on this finished content idea.","expected_behavior":"激活本Skill并给出通过/重构/小众结论。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我想讲外婆去世，怎样找到更普遍的情感母题？","expected_behavior":"不激活本Skill，应激活emotional-memory-topic。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"这条发布后完播下降，帮我看后台数据。","expected_behavior":"不激活本Skill，应激活data-comment-iteration。","notes":"发布后复盘"},
+{"id":"edge-01","type":"edge_case","prompt":"我的内容只服务三百个高价值采购决策者，需要过大人群这道门吗？","expected_behavior":"激活作轻量检查，但应承认小众商业使命，不强求大群体。","notes":"小众高价值"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

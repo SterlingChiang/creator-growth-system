@@ -1,0 +1,4 @@
+interface:
+  display_name: "Viral Four Gates"
+  short_description: "用理解、人群、回报与裂变四道门检查并提升选题传播潜力"
+  default_prompt: "Use $viral-four-gates to evaluate and improve this topic through the four propagation gates."

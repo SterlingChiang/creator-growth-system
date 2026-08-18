@@ -1,0 +1,7 @@
+{"skill":"audience-demand-diagnosis","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我做租房改造，知道用户是刚毕业女生，但不知道她们到底为什么看。","expected_behavior":"激活本Skill，用六类需求与好奇/认同/得到深化需求。","notes":"人口画像到需求"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"同一个护肤主题，搜索用户和首页闲逛用户应该有什么不同承诺？","expected_behavior":"激活本Skill，区分搜索效率与闲逛发现。","notes":"进入情境"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Help me identify the audience need behind this content idea, not just demographics.","expected_behavior":"激活本Skill，输出具体使用时刻和主需求。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我会画画和编程，到底做哪个赛道？","expected_behavior":"不激活本Skill，应激活content-positioning。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"这条已经发了，点击率低但完播高，怎么复盘？","expected_behavior":"不激活本Skill，应激活data-comment-iteration。","notes":"发布后诊断"},
+{"id":"edge-01","type":"edge_case","prompt":"用户说想看干货，我是不是只要多塞信息？","expected_behavior":"激活但需把‘干货’澄清为具体解决问题/成长需求，不能直接等同信息量。","notes":"模糊需求词"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

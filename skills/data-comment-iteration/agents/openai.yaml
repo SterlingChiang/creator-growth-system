@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data and Comment Iteration"
+  short_description: "结合发布数据与评论语义定位内容故障，并设计下一轮验证实验"
+  default_prompt: "Use $data-comment-iteration to diagnose this published content and design the next experiment."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Follower Series"
+  short_description: "把一次性爆款改造成持续价值明确、能够促进关注转化的内容系列"
+  default_prompt: "Use $follower-series to turn this successful post into a series that converts viewers into followers."

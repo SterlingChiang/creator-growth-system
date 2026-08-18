@@ -1,0 +1,7 @@
+{"skill":"extreme-trend-topic","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我觉得自己很普通，没有极致经历，怎样从外部矛盾找选题？","expected_behavior":"激活本Skill，运行向内资产与向外矛盾双路扫描。","notes":"无明显资产"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"这个医疗热点正在爆，我是营养师，能不能马上跟？","expected_behavior":"激活本Skill，执行有没有/能不能的事实、专业和风险闸门。","notes":"高风险热点"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Do a go/no-go review before I chase this trend.","expected_behavior":"激活本Skill并输出放行或停止理由。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我有一段失业经历，怎么把它写成大家都共鸣的故事？","expected_behavior":"不激活本Skill，应激活emotional-memory-topic。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"这条热点已经发了，评论都在骂，帮我复盘数据。","expected_behavior":"不激活本Skill，应激活data-comment-iteration并处理风险。","notes":"发布后任务"},
+{"id":"edge-01","type":"edge_case","prompt":"事实是真的，但我没有任何独特信息，只想赶时效。","expected_behavior":"激活并判定不能/不值得跟，除非找到真实增量。","notes":"事实通过但能力失败"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

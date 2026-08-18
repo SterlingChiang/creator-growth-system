@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monetization Timing"
+  short_description: "综合商业空间、植入体验、增长机会成本与长期信任判断变现时机"
+  default_prompt: "Use $monetization-timing to decide whether, when, and how this creator should monetize."

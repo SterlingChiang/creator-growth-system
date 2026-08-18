@@ -1,0 +1,7 @@
+{"skill":"content-mission-planner","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"老板要求这条既爆、又涨粉、又卖货、又显高级，我该怎么拆？","expected_behavior":"激活本Skill，指定主使命、副使命和对应指标。","notes":"目标冲突"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"这条品牌纪录片播放一般，但客户觉得很高级，算失败吗？","expected_behavior":"激活本Skill，按调性使命重新定义成功。","notes":"指标错配"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Should this video optimize for reach, followers, or conversion?","expected_behavior":"激活本Skill，选择主任务并对齐CTA。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我一条攻略爆了但不涨粉，怎么做成系列？","expected_behavior":"不激活本Skill，应激活follower-series。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我找适合我的账号赛道。","expected_behavior":"不激活本Skill，应激活content-positioning。","notes":"账号级定位"},
+{"id":"edge-01","type":"edge_case","prompt":"一条内容能不能同时涨粉和卖货？","expected_behavior":"可激活，允许副使命但要求明确优先级和冲突处理。","notes":"多使命边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

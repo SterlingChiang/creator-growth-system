@@ -1,0 +1,4 @@
+interface:
+  display_name: "Product Content Fit"
+  short_description: "发现适合内容创作者的可售产品，并由购买证据反推内容形式"
+  default_prompt: "Use $product-content-fit to identify a sellable offer and derive the content needed to earn purchase trust."

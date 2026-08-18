@@ -1,0 +1,4 @@
+interface:
+  display_name: "Extreme and Trend Topics"
+  short_description: "从极致资产和公共矛盾寻找高势能选题，并判断热点表达风险"
+  default_prompt: "Use $extreme-trend-topic to find a high-potential topic and assess whether the trend is safe to pursue."

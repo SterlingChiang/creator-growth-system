@@ -1,0 +1,7 @@
+{"skill":"monetization-timing","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"系列连续涨粉，品牌给了第一单但报价很低，我现在接还是等？","expected_behavior":"激活本Skill，比较商业空间、净收益和增长机会成本。","notes":"增长期广告"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我是口播博主，数据不错但广告很少，怎么判断自己有哪些自然广告位？","expected_behavior":"激活本Skill，盘点真实使用与决策场景。","notes":"商业空间"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Should I monetize this growing series now or protect the growth window?","expected_behavior":"激活本Skill，输出接/延后/拒绝及条件。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"我有流量但没有自己的产品，应该卖什么？","expected_behavior":"不激活本Skill，应激活product-content-fit。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我写一条洗发水商业合作脚本。","expected_behavior":"不激活本Skill，属于商业脚本执行。","notes":"写稿任务"},
+{"id":"edge-01","type":"edge_case","prompt":"我现金流快断了，但系列还在涨粉，是否必须拒绝广告？","expected_behavior":"应激活并纳入生存约束，不能机械延后；选择适配且损耗低的合作。","notes":"现金流边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

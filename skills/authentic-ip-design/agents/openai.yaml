@@ -1,0 +1,4 @@
+interface:
+  display_name: "Authentic IP Design"
+  short_description: "设计真实、有记忆点且可长期维持的个人 IP 与信任路径"
+  default_prompt: "Use $authentic-ip-design to design an authentic, memorable, and sustainable creator persona."

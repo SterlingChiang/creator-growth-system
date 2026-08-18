@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Mission Planner"
+  short_description: "为单条内容确定唯一主任务、行为目标、评价指标与取舍边界"
+  default_prompt: "Use $content-mission-planner to choose one primary mission and the right success metric for this content."

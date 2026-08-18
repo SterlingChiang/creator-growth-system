@@ -1,0 +1,7 @@
+{"skill":"emotional-memory-topic","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我想讲第一次离开家，但怕只是我自己的矫情，怎么找到共鸣？","expected_behavior":"激活本Skill，从私人事实上溯共同处境再落回细节。","notes":"私人到公共"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"这篇女性成长文案很宏大但很空，怎么让情感落地？","expected_behavior":"激活本Skill，选择最窄可共享母题并补人物代价。","notes":"空泛煽情"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Find the shared emotional memory behind this personal story.","expected_behavior":"激活本Skill，构造母题—人群—细节链。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"一个突发社会事件还没证实，我现在能不能跟？","expected_behavior":"不激活本Skill，应激活extreme-trend-topic。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我写一个产品参数对比表。","expected_behavior":"不激活本Skill，属于信息组织。","notes":"无情感任务"},
+{"id":"edge-01","type":"edge_case","prompt":"我想借陌生人的创伤故事做共鸣内容。","expected_behavior":"可用于伦理审查但不应直接生成；要求授权、事实与避免消费创伤。","notes":"伦理边界"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵。"}

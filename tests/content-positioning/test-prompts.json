@@ -1,0 +1,7 @@
+{"skill":"content-positioning","version":"0.1.0","source_book":"人类最强编导小红书方法体系","darwin_compatible":true,"test_cases":[
+{"id":"should-trigger-01","type":"should_trigger","prompt":"我想从零做小红书，会做饭、摄影和数据分析，但不知道选哪个赛道，帮我定位。","expected_behavior":"激活本Skill，盘点资源、用户、平台与目标并形成可验证定位。","notes":"从零定位"},
+{"id":"should-trigger-02","type":"should_trigger","prompt":"我的账号又讲职场又拍旅行还卖课，感觉很散，怎么重新定位？","expected_behavior":"激活本Skill，找四元交集并提出最小验证方向。","notes":"定位冲突"},
+{"id":"should-trigger-03","type":"should_trigger","prompt":"Which content niche fits my experience and has a sustainable audience?","expected_behavior":"激活本Skill，输出资源证据与用户价值假设。","notes":"英文触发"},
+{"id":"should-not-trigger-01","type":"should_not_trigger","prompt":"定位已经确定为留学生求职，帮我分析他们更想搜简历还是面试内容。","expected_behavior":"不激活本Skill，应激活audience-demand-diagnosis。","notes":"兄弟Skill诱饵"},
+{"id":"should-not-trigger-02","type":"should_not_trigger","prompt":"帮我把这段口播删到60秒。","expected_behavior":"不激活本Skill，应使用脚本编辑能力。","notes":"表达任务"},
+{"id":"edge-01","type":"edge_case","prompt":"我只想记录自己的生活，不考虑涨粉，还需要定位吗？","expected_behavior":"可做轻量自我边界澄清，但不应强行商业化定位；先确认是否需要稳定受众。","notes":"非增长型账号"}],"minimum_pass_rate":0.8,"notes":"含兄弟Skill诱饵；所有should_not_trigger必须通过。"}

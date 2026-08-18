@@ -1,0 +1,4 @@
+interface:
+  display_name: "Multimodal Video Script"
+  short_description: "用画面先行、声画互补与低理解成本原则编写短视频脚本"
+  default_prompt: "Use $low-cost-multimodal-script to turn this idea into a concise audiovisual short-video script."
