@@ -47,7 +47,7 @@
 ### 安装全部 Skills
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/SterlingChiang/creator-growth-system.git
 cd creator-growth-system
 mkdir -p "${CODEX_HOME:-$HOME/.codex}/skills"
 cp -R skills/* "${CODEX_HOME:-$HOME/.codex}/skills/"
